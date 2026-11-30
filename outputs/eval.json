@@ -1,0 +1,136 @@
+{
+ "results": {
+  "Baseline: Majority class": {
+   "accuracy": 0.5430976430976431,
+   "macro_f1": 0.23463524619972362
+  },
+  "Proposed: Decision Tree": {
+   "accuracy": 0.7656565656565657,
+   "macro_f1": 0.6435254626698051
+  },
+  "Proposed: Random Forest": {
+   "accuracy": 0.8095117845117845,
+   "macro_f1": 0.6879599775577584
+  }
+ },
+ "perclass": {
+  "Baseline: Majority class": {
+   "functional": {
+    "precision": 0.5430976430976431,
+    "recall": 1.0,
+    "f1": 0.7039057385991708
+   },
+   "functional needs repair": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+   },
+   "non functional": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+   }
+  },
+  "Proposed: Decision Tree": {
+   "functional": {
+    "precision": 0.7911569638909359,
+    "recall": 0.8319900805951643,
+    "f1": 0.8110599078341014
+   },
+   "functional needs repair": {
+    "precision": 0.3916184971098266,
+    "recall": 0.31402085747392816,
+    "f1": 0.3485530546623794
+   },
+   "non functional": {
+    "precision": 0.7851464910288439,
+    "recall": 0.7572836801752464,
+    "f1": 0.7709634255129348
+   }
+  },
+  "Proposed: Random Forest": {
+   "functional": {
+    "precision": 0.8082306830907054,
+    "recall": 0.8949163050216987,
+    "f1": 0.8493674610179465
+   },
+   "functional needs repair": {
+    "precision": 0.5654885654885655,
+    "recall": 0.31517960602549244,
+    "f1": 0.40476190476190477
+   },
+   "non functional": {
+    "precision": 0.8392479435957697,
+    "recall": 0.7822562979189486,
+    "f1": 0.8097505668934241
+   }
+  }
+ },
+ "cm": {
+  "Baseline: Majority class": [
+   [
+    6452,
+    0,
+    0
+   ],
+   [
+    863,
+    0,
+    0
+   ],
+   [
+    4565,
+    0,
+    0
+   ]
+  ],
+  "Proposed: Decision Tree": [
+   [
+    5368,
+    283,
+    801
+   ],
+   [
+    447,
+    271,
+    145
+   ],
+   [
+    970,
+    138,
+    3457
+   ]
+  ],
+  "Proposed: Random Forest": [
+   [
+    5774,
+    145,
+    533
+   ],
+   [
+    440,
+    272,
+    151
+   ],
+   [
+    930,
+    64,
+    3571
+   ]
+  ]
+ },
+ "top_importance": {
+  "quantity": 0.1141,
+  "longitude": 0.1064,
+  "latitude": 0.1062,
+  "extraction": 0.0622,
+  "waterpoint": 0.06,
+  "gps_height": 0.0566,
+  "funder": 0.0404,
+  "population": 0.0401,
+  "age": 0.0375,
+  "construction_year": 0.0362,
+  "installer": 0.0334,
+  "payment": 0.0331
+ }
+}

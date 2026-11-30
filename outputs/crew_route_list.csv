@@ -1,0 +1,251 @@
+crew,visit_order,id,rank,region,lga,ward,waterpoint_type,latitude,longitude,risk_score
+Crew 1,1,42149,1,Lindi,Nachingwea,Mnero Miembeni,other,-10.26306843,38.62678377,1.0
+Crew 1,2,9048,174,Lindi,Nachingwea,Mnero Miembeni,communal standpipe multiple,-10.2357766,38.62465342,1.0
+Crew 1,3,9583,196,Lindi,Nachingwea,Namikango,communal standpipe multiple,-10.20461873,38.59245204,1.0
+Crew 1,4,40565,246,Lindi,Nachingwea,Namikango,communal standpipe multiple,-10.20525259,38.58300741,1.0
+Crew 1,5,7178,53,Lindi,Nachingwea,Mnero Ngongo,other,-10.16962825,38.624778000000006,1.0
+Crew 1,6,17463,216,Lindi,Nachingwea,Kipara Mnero,other,-10.13392144,38.64447143,1.0
+Crew 1,7,7382,63,Lindi,Nachingwea,Mtua,other,-10.27988929,38.49584721,1.0
+Crew 1,8,60751,112,Lindi,Nachingwea,Mbondo,communal standpipe multiple,-10.37219728,38.22573851,1.0
+Crew 1,9,70278,181,Lindi,Nachingwea,Mbondo,communal standpipe multiple,-10.37272045,38.22521923,1.0
+Crew 1,10,58649,132,Lindi,Nachingwea,Matekwe,communal standpipe multiple,-10.5988186,38.1316415,1.0
+Crew 1,11,17559,163,Mtwara,Nanyumbu,Sengenya,other,-10.8915368,38.35412439,1.0
+Crew 1,12,11783,152,Mtwara,Nanyumbu,Maratani,other,-10.926749,38.6169633,1.0
+Crew 1,13,63355,97,Mtwara,Masasi,Namajani,other,-10.78847787,38.62650772,1.0
+Crew 1,14,7955,55,Mtwara,Masasi,Namajani,other,-10.76965111,38.62086098,1.0
+Crew 1,15,1195,27,Mtwara,Masasi,Namajani,other,-10.7703091,38.61831821,1.0
+Crew 1,16,1370,106,Mtwara,Masasi,Namajani,other,-10.75377742,38.64084614,1.0
+Crew 1,17,53596,147,Mtwara,Masasi,Namajani,other,-10.7275631,38.61960568,1.0
+Crew 1,18,61156,88,Mtwara,Nanyumbu,Makonona,other,-11.20134142,38.56404737,1.0
+Crew 1,19,61481,84,Ruvuma,Mbinga,Litumbandyosi,communal standpipe,-10.53071074,35.05927867,1.0
+Crew 1,20,53852,225,Ruvuma,Mbinga,Litumbandyosi,communal standpipe,-10.53230439,35.05863764,1.0
+Crew 1,21,50611,66,Ruvuma,Mbinga,Litumbandyosi,communal standpipe,-10.52100133,35.05839387,1.0
+Crew 1,22,72950,41,Ruvuma,Songea Rural,Wino,communal standpipe,-9.78143663,35.23502974,1.0
+Crew 1,23,7849,42,Iringa,Makete,Kipagalo,communal standpipe,-9.35608162,34.01888743,1.0
+Crew 1,24,57331,74,Mbeya,Kyela,Ipinda,communal standpipe,-9.42750951,33.90777163,1.0
+Crew 1,25,507,13,Mbeya,Kyela,Makwale,communal standpipe,-9.48256962,33.94311547,1.0
+Crew 1,26,70813,34,Mbeya,Kyela,Mwaya,communal standpipe,-9.52715045,33.85924325,1.0
+Crew 1,27,16988,166,Mbeya,Kyela,Busole,communal standpipe,-9.56808351,33.84592119,1.0
+Crew 1,28,46362,133,Mbeya,Kyela,Ikolo,communal standpipe,-9.59732235,33.8496713,1.0
+Crew 1,29,70088,212,Mbeya,Kyela,Ikolo,communal standpipe,-9.60369272,33.84765911,1.0
+Crew 1,30,51117,240,Mbeya,Kyela,Ikolo,communal standpipe,-9.61870727,33.84917871,1.0
+Crew 1,31,56474,241,Mbeya,Kyela,Katumbasongwe,communal standpipe,-9.63871517,33.84282379,1.0
+Crew 1,32,21321,180,Mbeya,Kyela,Katumbasongwe,communal standpipe,-9.64868115,33.84889455,1.0
+Crew 1,33,59965,173,Mbeya,Kyela,Katumbasongwe,communal standpipe,-9.66903381,33.87511174,1.0
+Crew 1,34,46042,4,Mbeya,Kyela,Ikolo,communal standpipe,-9.64936555,33.89360067,1.0
+Crew 1,35,58005,124,Mbeya,Kyela,Ikolo,communal standpipe,-9.64483139,33.89177033,1.0
+Crew 1,36,23050,210,Mbeya,Kyela,Ikolo,communal standpipe,-9.63860085,33.8891648,1.0
+Crew 1,37,49514,118,Mbeya,Kyela,Ngonga,communal standpipe,-9.65079966,33.90202306,1.0
+Crew 1,38,28465,136,Mbeya,Kyela,Ngonga,communal standpipe,-9.65453557,33.90541453,1.0
+Crew 1,39,25647,215,Mbeya,Kyela,Ngonga,communal standpipe,-9.66143545,33.90462415,1.0
+Crew 1,40,26313,211,Mbeya,Kyela,Ngonga,communal standpipe,-9.65136039,33.93627305,1.0
+Crew 1,41,10445,86,Mbeya,Kyela,Bujonde,communal standpipe,-9.63940307,33.93132885,1.0
+Crew 1,42,60757,199,Mbeya,Kyela,Bujonde,communal standpipe,-9.61046995,33.91749502,1.0
+Crew 1,43,67106,224,Mbeya,Kyela,Bujonde,communal standpipe,-9.61350731,33.90871721,1.0
+Crew 1,44,73564,142,Mbeya,Kyela,Kyela Urban,communal standpipe,-9.5884459,33.89195545,1.0
+Crew 1,45,67707,214,Mbeya,Kyela,Kyela Urban,communal standpipe,-9.58096147,33.9035135,1.0
+Crew 1,46,64647,153,Mbeya,Kyela,Kyela Urban,communal standpipe,-9.58024743,33.87791832,1.0
+Crew 1,47,18763,202,Mbeya,Kyela,Kyela Urban,communal standpipe,-9.59702963,33.8649903,1.0
+Crew 1,48,26830,73,Mbeya,Kyela,Katumbasongwe,communal standpipe,-9.691495800000002,33.918496000000005,1.0
+Crew 1,49,13911,56,Mbeya,Kyela,Katumbasongwe,communal standpipe,-9.70238194,33.92306511,1.0
+Crew 1,50,69054,186,Mbeya,Kyela,Ipande,communal standpipe,-9.48891792,33.81252533,1.0
+Crew 2,1,61885,8,Mtwara,Tandahimba,Chaume,communal standpipe multiple,-10.61915849,39.44774251,1.0
+Crew 2,2,57413,23,Mtwara,Tandahimba,Lukokoda,communal standpipe multiple,-10.86023841,39.55462235,1.0
+Crew 2,3,71164,232,Mtwara,Tandahimba,Namikupa,communal standpipe multiple,-10.8582539,39.58763832,1.0
+Crew 2,4,40895,38,Mtwara,Tandahimba,Namikupa,communal standpipe multiple,-10.85939545,39.58774218,1.0
+Crew 2,5,7573,179,Mtwara,Tandahimba,Maundo,communal standpipe multiple,-10.88962236,39.60624957,1.0
+Crew 2,6,48502,94,Mtwara,Tandahimba,Maundo,communal standpipe multiple,-10.89694935,39.63114307,1.0
+Crew 2,7,46862,187,Mtwara,Tandahimba,Namikupa,communal standpipe multiple,-10.84664362,39.62871286,1.0
+Crew 2,8,18719,51,Mtwara,Tandahimba,Namikupa,communal standpipe multiple,-10.8144786,39.65341132,1.0
+Crew 2,9,41052,206,Mtwara,Tandahimba,Namikupa,communal standpipe multiple,-10.8135874,39.6547971,1.0
+Crew 2,10,25998,72,Mtwara,Tandahimba,Naputa,communal standpipe multiple,-10.8580047,39.66918663,1.0
+Crew 2,11,28955,228,Mtwara,Tandahimba,Naputa,communal standpipe multiple,-10.84698843,39.70360938,1.0
+Crew 2,12,47257,198,Mtwara,Tandahimba,Mkoreha,communal standpipe multiple,-10.88791151,39.73878938,1.0
+Crew 2,13,63551,183,Mtwara,Tandahimba,Mihambwe,communal standpipe multiple,-10.81753507,39.80084084,1.0
+Crew 2,14,24195,243,Mtwara,Tandahimba,Mihambwe,communal standpipe multiple,-10.78839105,39.75384552,1.0
+Crew 2,15,65092,213,Mtwara,Tandahimba,Mihambwe,communal standpipe multiple,-10.78516771,39.75263866,1.0
+Crew 2,16,56730,201,Mtwara,Mtwara Rural,Namtuhuka,communal standpipe multiple,-10.72304278,39.82619015,1.0
+Crew 2,17,16902,36,Mtwara,Tandahimba,Michenjele,communal standpipe multiple,-10.80046511,39.87713592,1.0
+Crew 2,18,30843,134,Mtwara,Mtwara Rural,Kiromba,communal standpipe multiple,-10.61723552,40.0364076,1.0
+Crew 2,19,73197,49,Mtwara,Mtwara Rural,Nanguruwe,other,-10.44898471,40.11000244,1.0
+Crew 2,20,70998,64,Mtwara,Mtwara Urban,Ufukoni,other,-10.31232401,40.14529597,1.0
+Crew 2,21,68898,208,Mtwara,Mtwara Urban,Likombe,other,-10.28176496,40.20201195,1.0
+Crew 2,22,32122,165,Mtwara,Tandahimba,Mnyawa,communal standpipe multiple,-10.90584907,39.5681531,1.0
+Crew 2,23,5491,18,Mtwara,Tandahimba,Mkundi,communal standpipe multiple,-10.9317924,39.48663721,1.0
+Crew 2,24,52632,90,Mtwara,Tandahimba,Mkundi,communal standpipe multiple,-10.92945187,39.48546218,1.0
+Crew 2,25,19679,193,Mtwara,Masasi,Mkululu,other,-10.75837484,39.11591108,1.0
+Crew 2,26,68665,116,Mtwara,Masasi,Mkululu,other,-10.80389775,39.06591958,1.0
+Crew 2,27,9840,135,Mtwara,Masasi,Mkululu,other,-10.80269944,39.06332752,1.0
+Crew 2,28,72251,24,Mtwara,Masasi,Mkululu,other,-10.83776826,39.07719567,1.0
+Crew 2,29,46300,14,Mtwara,Masasi,Mbuyuni,other,-10.8701164,39.05388143,1.0
+Crew 2,30,70473,188,Mtwara,Masasi,Mbuyuni,other,-10.87153082,39.05410934,1.0
+Crew 2,31,20062,184,Mtwara,Masasi,Mbuyuni,other,-10.89266072,39.07231802,1.0
+Crew 2,32,1749,250,Mtwara,Masasi,Chiugutwa,other,-10.84812523,39.00536923,1.0
+Crew 2,33,1822,127,Mtwara,Masasi,Chiugutwa,other,-10.85829487,38.94559125,1.0
+Crew 2,34,1565,217,Mtwara,Masasi,Chiugutwa,other,-10.88998311,38.95292809,1.0
+Crew 2,35,59404,169,Mtwara,Masasi,Chiugutwa,other,-10.88961628,38.9285343,1.0
+Crew 2,36,29808,75,Mtwara,Masasi,Mpindimbi,communal standpipe multiple,-10.68465869,39.02354483,1.0
+Crew 2,37,69891,80,Mtwara,Masasi,Chigungu,other,-10.6017969,38.90258384,1.0
+Crew 2,38,35576,141,Mtwara,Masasi,Lukulendi,other,-10.61217685,38.81692876,1.0
+Crew 2,39,5934,99,Lindi,Nachingwea,Naipanga,communal standpipe,-10.48889853,38.82117354,1.0
+Crew 2,40,12049,21,Lindi,Nachingwea,Naipanga,communal standpipe,-10.48559679,38.81615486,1.0
+Crew 2,41,36165,89,Lindi,Nachingwea,Mnero Miembeni,communal standpipe multiple,-10.28415714,38.64937551,1.0
+Crew 2,42,39830,230,Lindi,Nachingwea,Kipara Mnero,other,-10.17354488,38.66098733,1.0
+Crew 2,43,29170,22,Lindi,Nachingwea,Chiola,communal standpipe multiple,-10.20538396,38.84068202,1.0
+Crew 2,44,13390,161,Lindi,Ruangwa,Likunja,other,-10.17250674,38.92499903,1.0
+Crew 2,45,69597,154,Lindi,Ruangwa,Ruangwa,other,-10.06108432,38.9308566,1.0
+Crew 2,46,23447,167,Lindi,Ruangwa,Mbekenyera,other,-9.96924234,38.96502476,1.0
+Crew 2,47,5608,39,Lindi,Ruangwa,Mbekenyera,other,-9.96223876,38.96150919,1.0
+Crew 2,48,7848,150,Mtwara,Masasi,Nanganga,communal standpipe multiple,-10.3606124,39.23881189,1.0
+Crew 2,49,46936,239,Mtwara,Masasi,Namajani,other,-10.7276343,38.65103138,1.0
+Crew 2,50,32415,158,Mtwara,Nanyumbu,Maratani,other,-10.8769162,38.69172212,1.0
+Crew 3,1,57481,6,Kagera,Bukoba Rural,Katoma,communal standpipe,-1.2707855,31.75363548,1.0
+Crew 3,2,18625,105,Kagera,Karagwe,Kibondo,other,-1.76989069,30.99457552,1.0
+Crew 3,3,2271,93,Kagera,Karagwe,Kyerwa,other,-1.35571156,30.77395304,1.0
+Crew 3,4,42665,220,Kagera,Karagwe,Kyerwa,other,-1.32818876,30.78923176,1.0
+Crew 3,5,19532,59,Kagera,Karagwe,Kaisho,other,-1.26697811,30.70148687,1.0
+Crew 3,6,38541,50,Shinyanga,Bukombe,Runzewe,other,-3.39705876,31.59262604,1.0
+Crew 3,7,34833,76,Shinyanga,Bukombe,Bukombe,other,-3.51741102,32.04599372,1.0
+Crew 3,8,28335,146,Shinyanga,Bukombe,Bukombe,other,-3.62191203,32.06535095,1.0
+Crew 3,9,52313,67,Shinyanga,Bukombe,Masumbwe,other,-3.67700167,32.15085908,1.0
+Crew 3,10,67228,110,Tabora,Urambo,Igombe Mkulu,other,-4.5361099000000005,32.23319566,1.0
+Crew 3,11,69919,223,Tabora,Urambo,Milambo,other,-4.65814786,32.23984662,1.0
+Crew 3,12,56642,128,Tabora,Urambo,Milambo,other,-4.66195478,32.25229776,1.0
+Crew 3,13,53349,37,Tabora,Urambo,Milambo,other,-4.65568528,32.26318865,1.0
+Crew 3,14,18308,83,Tabora,Tabora Urban,Itonjanda,other,-5.03238508,32.95109847,1.0
+Crew 3,15,62048,176,Rukwa,Mpanda,Mtapenda,communal standpipe,-6.3203428,31.17336598,1.0
+Crew 3,16,10798,149,Rukwa,Mpanda,Mtapenda,communal standpipe,-6.32330861,31.17208747,1.0
+Crew 3,17,47285,245,Rukwa,Mpanda,Nsimbo,communal standpipe,-6.37737831,31.17197783,1.0
+Crew 3,18,14716,226,Rukwa,Nkasi,Mtenga,other,-7.34690341,31.09647451,1.0
+Crew 3,19,35942,209,Rukwa,Nkasi,Kirando,other,-7.40142231,30.64134605,1.0
+Crew 3,20,25264,178,Rukwa,Nkasi,Kirando,communal standpipe,-7.37017762,30.624647,1.0
+Crew 3,21,56285,171,Rukwa,Nkasi,Kabwe,other,-7.24439456,30.55542947,1.0
+Crew 3,22,27626,168,Rukwa,Sumbawanga Rural,Mpui,other,-8.38903447,31.82439614,1.0
+Crew 3,23,61966,108,Kigoma,Kigoma Rural,Matendo,communal standpipe multiple,-4.85194325,29.89894682,1.0
+Crew 3,24,3797,9,Kigoma,Kigoma Rural,Matendo,communal standpipe multiple,-4.85188835,29.89400598,1.0
+Crew 3,25,57336,45,Kigoma,Kigoma Urban,Rubuga,communal standpipe multiple,-4.90913971,29.69350444,1.0
+Crew 3,26,55870,195,Kigoma,Kigoma Urban,Kasingirima,communal standpipe multiple,-4.91802226,29.69473517,1.0
+Crew 3,27,51817,151,Kigoma,Kigoma Urban,Buhanda businde,communal standpipe multiple,-4.86533691,29.67074389,1.0
+Crew 3,28,22443,221,Kigoma,Kigoma Urban,Buhanda businde,communal standpipe,-4.86650174,29.66682289,1.0
+Crew 3,29,72509,249,Kigoma,Kigoma Rural,Kagongo,communal standpipe multiple,-4.75124497,29.68526521,1.0
+Crew 3,30,31475,162,Kigoma,Kigoma Rural,Kagongo,communal standpipe multiple,-4.74884621,29.68727656,1.0
+Crew 3,31,67458,115,Kigoma,Kigoma Rural,Bitale,communal standpipe multiple,-4.69108026,29.70955539,1.0
+Crew 3,32,36788,61,Kigoma,Kigoma Rural,Bitale,communal standpipe multiple,-4.67781632,29.7088232,1.0
+Crew 3,33,53362,102,Kigoma,Kasulu,Muyama,communal standpipe multiple,-4.24547886,30.13448708,1.0
+Crew 3,34,12068,28,Mwanza,Geita,Nyang'hwale,communal standpipe multiple,-2.627967325,33.079373095,1.0
+Crew 3,35,10034,33,Mwanza,Geita,Kakora,communal standpipe multiple,-2.627967325,33.079373095,1.0
+Crew 3,36,21916,40,Mwanza,Magu,Mkula,other,-2.627967325,33.079373095,1.0
+Crew 3,37,45915,57,Mwanza,Magu,Nkungulu,other,-2.627967325,33.079373095,1.0
+Crew 3,38,71884,81,Mwanza,Magu,Mkula,other,-2.627967325,33.079373095,1.0
+Crew 3,39,37215,96,Mwanza,Magu,Igalukilo,other,-2.627967325,33.079373095,1.0
+Crew 3,40,882,107,Mwanza,Geita,Nyang'hwale,other,-2.627967325,33.079373095,1.0
+Crew 3,41,51078,111,Mwanza,Magu,Ngasamo,other,-2.627967325,33.079373095,1.0
+Crew 3,42,66512,125,Mwanza,Magu,Malili,other,-2.627967325,33.079373095,1.0
+Crew 3,43,49099,129,Mwanza,Geita,Chigunga,communal standpipe multiple,-2.627967325,33.079373095,1.0
+Crew 3,44,10833,131,Mwanza,Magu,Ngasamo,other,-2.627967325,33.079373095,1.0
+Crew 3,45,453,139,Mwanza,Magu,Malili,other,-2.627967325,33.079373095,1.0
+Crew 3,46,63917,144,Mwanza,Geita,Kakora,communal standpipe multiple,-2.627967325,33.079373095,1.0
+Crew 3,47,71456,185,Mwanza,Magu,Mkula,other,-2.627967325,33.079373095,1.0
+Crew 3,48,15225,194,Mwanza,Magu,Malili,other,-2.627967325,33.079373095,1.0
+Crew 3,49,8693,244,Mwanza,Magu,Ngasamo,other,-2.627967325,33.079373095,1.0
+Crew 3,50,69109,91,Mwanza,Ukerewe,Namagondo,communal standpipe,-2.06086148,33.05168615,1.0
+Crew 4,1,51897,2,Singida,Singida Rural,Munga'a,other,-4.97090922,34.85944848,1.0
+Crew 4,2,22787,148,Singida,Singida Rural,Munga'a,other,-4.97517774,34.85117277,1.0
+Crew 4,3,12750,120,Singida,Singida Rural,Munga'a,communal standpipe,-4.96854435,34.8801893,1.0
+Crew 4,4,43678,121,Singida,Singida Rural,Ntuntu,other,-5.08731419,34.87945468,1.0
+Crew 4,5,59047,7,Singida,Singida Rural,Dung'unyi,other,-5.06713274,34.80877719,1.0
+Crew 4,6,32891,60,Singida,Singida Rural,Dung'unyi,other,-5.0905329,34.80493885,1.0
+Crew 4,7,10924,44,Singida,Singida Rural,Ihanja,communal standpipe,-5.05564503,34.68125421,1.0
+Crew 4,8,24130,46,Singida,Singida Rural,Naintiri,other,-5.16692398,34.63400441,1.0
+Crew 4,9,66291,70,Singida,Singida Rural,Naintiri,other,-5.16964482,34.62605354,1.0
+Crew 4,10,56613,82,Singida,Singida Rural,Naintiri,communal standpipe,-5.16967866,34.618293200000004,1.0
+Crew 4,11,2651,71,Singida,Singida Rural,Ikungu,communal standpipe,-5.19063734,34.7093461,1.0
+Crew 4,12,21958,229,Singida,Singida Rural,Ikungu,communal standpipe,-5.18580647,34.71037425,1.0
+Crew 4,13,68606,3,Singida,Singida Rural,Ntuntu,other,-5.15540036,34.95066364,1.0
+Crew 4,14,68955,98,Singida,Singida Rural,Ntuntu,communal standpipe,-5.12552298,34.99168489,1.0
+Crew 4,15,61685,10,Singida,Singida Rural,Misughaa,communal standpipe,-5.05291536,35.02413529,1.0
+Crew 4,16,10345,126,Singida,Singida Rural,Misughaa,other,-5.04989564,35.03266049,1.0
+Crew 4,17,60384,15,Singida,Singida Rural,Siuyu,communal standpipe,-4.99894212,35.00067319,1.0
+Crew 4,18,50766,237,Singida,Singida Rural,Mgori,communal standpipe,-4.96918114,35.21742674,1.0
+Crew 4,19,61924,79,Singida,Singida Rural,Mang'onyi,communal standpipe,-5.28074179,35.08625152,1.0
+Crew 4,20,21103,113,Singida,Singida Rural,Mang'onyi,communal standpipe,-5.27029187,34.94123619,1.0
+Crew 4,21,6382,175,Singida,Manyoni,Kilimatinde,communal standpipe multiple,-5.76773216,35.00498896,1.0
+Crew 4,22,30412,114,Singida,Manyoni,Chikola,communal standpipe multiple,-6.07084267,34.83728919,1.0
+Crew 4,23,64167,182,Singida,Manyoni,Ipande,communal standpipe multiple,-5.79269836,34.57491529,1.0
+Crew 4,24,48584,234,Singida,Manyoni,Itigi,communal standpipe multiple,-5.70081928,34.49253894,1.0
+Crew 4,25,62801,101,Singida,Manyoni,Sanza,communal standpipe multiple,-6.36223689,35.20717444,1.0
+Crew 4,26,15620,130,Dodoma,Dodoma Urban,Mkonze,communal standpipe multiple,-6.26470773,35.71919026,1.0
+Crew 4,27,33275,170,Dodoma,Dodoma Urban,Mpunguzi,other,-6.30406345,35.76279684,1.0
+Crew 4,28,32032,123,Dodoma,Chamwino,Handali,other,-6.35074288,36.0531155,1.0
+Crew 4,29,13413,191,Dodoma,Chamwino,Msamalo,other,-6.26030733,36.05931868,1.0
+Crew 4,30,65008,29,Dodoma,Chamwino,Msamalo,other,-6.28778745,36.15810332,1.0
+Crew 4,31,61682,20,Dodoma,Chamwino,Dabalo,other,-5.79932239,36.11378156,1.0
+Crew 4,32,8801,65,Morogoro,Kilosa,Berega,other,-6.19973404,37.13629415,1.0
+Crew 4,33,60144,155,Morogoro,Mvomero,Hembeti,communal standpipe,-6.32278375,37.63119016,1.0
+Crew 4,34,43469,247,Tanga,Kilindi,Mvungwe,other,-5.49084945,37.34585983,1.0
+Crew 4,35,56144,5,Tanga,Pangani,Pangani Mashariki,other,-5.4182307000000005,38.97357509,1.0
+Crew 4,36,40190,47,Dar es Salaam,Kinondoni,Goba,communal standpipe,-6.74273198,39.16167274,1.0
+Crew 4,37,23023,95,Dar es Salaam,Ilala,Chanika,other,-6.97391498,39.10789343,1.0
+Crew 4,38,12438,233,Dar es Salaam,Temeke,Somangira,other,-6.93216909,39.48112371,1.0
+Crew 4,39,12613,235,Lindi,Kilwa,Kinjumbi,other,-8.38603028,39.19733151,1.0
+Crew 4,40,73283,48,Lindi,Kilwa,Kinjumbi,other,-8.38604717,39.18590872,1.0
+Crew 4,41,55024,109,Lindi,Kilwa,Chumo,other,-8.54902978,39.08053067,1.0
+Crew 4,42,44403,100,Lindi,Kilwa,Chumo,other,-8.55724591,39.05530007,1.0
+Crew 4,43,53011,87,Lindi,Kilwa,Chumo,other,-8.59261757,39.04724278,1.0
+Crew 4,44,39773,200,Lindi,Kilwa,Chumo,other,-8.55498071,39.00177558,1.0
+Crew 4,45,43462,54,Lindi,Kilwa,Chumo,other,-8.53982636,38.99380555,1.0
+Crew 4,46,997,35,Iringa,Makete,Kipagalo,communal standpipe,-9.35432544,34.05931351,1.0
+Crew 4,47,64891,77,Iringa,Makete,Kipagalo,communal standpipe,-9.34963603,34.05635139,1.0
+Crew 4,48,23359,32,Iringa,Makete,Kipagalo,communal standpipe,-9.34654565,34.04508629,1.0
+Crew 4,49,33635,26,Iringa,Makete,Kipagalo,communal standpipe,-9.34895341,34.03605186,1.0
+Crew 4,50,13461,137,Iringa,Makete,Kipagalo,communal standpipe,-9.3490775,34.03162016,1.0
+Crew 5,1,62023,11,Kilimanjaro,Moshi Rural,Marangu Mashariki,other,-3.28589026,37.5094891,1.0
+Crew 5,2,14626,203,Kilimanjaro,Moshi Rural,Marangu Magharibi,other,-3.28576595,37.50437013,1.0
+Crew 5,3,57867,192,Kilimanjaro,Moshi Rural,Marangu Mashariki,other,-3.28598378,37.51584003,1.0
+Crew 5,4,73267,52,Kilimanjaro,Moshi Rural,Marangu Mashariki,other,-3.29428014,37.51458783,1.0
+Crew 5,5,28468,218,Kilimanjaro,Moshi Rural,Marangu Mashariki,other,-3.3015629,37.5160083,1.0
+Crew 5,6,60695,222,Kilimanjaro,Moshi Rural,Marangu Mashariki,other,-3.27469703,37.51027261,1.0
+Crew 5,7,68017,119,Kilimanjaro,Moshi Rural,Okoani Kibosho,other,-3.22325542,37.29752944,1.0
+Crew 5,8,72158,122,Kilimanjaro,Moshi Rural,Okoani Kibosho,other,-3.22794437,37.296086200000005,1.0
+Crew 5,9,27502,69,Kilimanjaro,Moshi Rural,Kibosho Magharibi,other,-3.18660673,37.28734489,1.0
+Crew 5,10,51029,17,Kilimanjaro,Mwanga,Mwaniko,other,-3.60948914,37.66953784,1.0
+Crew 5,11,66209,231,Kilimanjaro,Mwanga,Kifula,other,-3.62264846,37.6666243,1.0
+Crew 5,12,10647,219,Kilimanjaro,Mwanga,Kifula,other,-3.62536639,37.66933805,1.0
+Crew 5,13,23041,78,Kilimanjaro,Mwanga,Kifula,other,-3.63073122,37.66891168,1.0
+Crew 5,14,36182,248,Kilimanjaro,Mwanga,Mwaniko,other,-3.62284007,37.67990446,1.0
+Crew 5,15,41941,189,Singida,Singida Rural,Maghojea,communal standpipe,-4.65794661,35.08022623,1.0
+Crew 5,16,8850,172,Singida,Singida Rural,Merya,communal standpipe,-4.69670507,34.96640895,1.0
+Crew 5,17,58849,85,Singida,Singida Rural,Merya,communal standpipe,-4.699424400000001,34.96696357,1.0
+Crew 5,18,5717,197,Singida,Singida Rural,Merya,communal standpipe,-4.69680037,34.96159445,1.0
+Crew 5,19,66792,68,Singida,Singida Rural,Ilongero,other,-4.67161515,34.89017752,1.0
+Crew 5,20,49383,31,Singida,Singida Rural,Ikhawoda,communal standpipe,-4.59979601,34.9412523,1.0
+Crew 5,21,4195,25,Singida,Singida Rural,Makuro,communal standpipe,-4.51163722,34.92795728,1.0
+Crew 5,22,60825,138,Singida,Singida Rural,Mtinko,communal standpipe,-4.53854372,34.8357263,1.0
+Crew 5,23,26151,238,Singida,Singida Rural,Kinyeto,other,-4.76125339,34.86731407,1.0
+Crew 5,24,52868,156,Singida,Singida Rural,Mgori,other,-4.829064099999999,34.96682728,1.0
+Crew 5,25,58786,92,Singida,Singida Rural,Munga'a,other,-4.9645156,34.85759711,1.0
+Crew 5,26,69327,242,Singida,Singida Rural,Sepuko,other,-4.77989368,34.60032502,1.0
+Crew 5,27,10716,12,Singida,Singida Rural,Sepuko,other,-4.75353507,34.58829665,1.0
+Crew 5,28,37979,190,Singida,Singida Rural,Sepuko,communal standpipe,-4.7625834000000005,34.54114535,1.0
+Crew 5,29,19393,62,Singida,Singida Rural,Sepuko,other,-4.76130001,34.53647858,1.0
+Crew 5,30,2743,104,Singida,Singida Rural,Sepuko,communal standpipe,-4.74919964,34.53102887,1.0
+Crew 5,31,45735,140,Shinyanga,Shinyanga Rural,Usanda,communal standpipe multiple,-3.83150085,33.27925257,1.0
+Crew 5,32,8026,43,Shinyanga,Bariadi,Mwamapalala,hand pump,-3.50663593,33.44110373,1.0
+Crew 5,33,47835,204,Shinyanga,Bariadi,Nkoma,hand pump,-3.50663593,33.44110373,1.0
+Crew 5,34,44111,19,Mwanza,Kwimba,Mwagi,other,-2.73250114,33.4685377,1.0
+Crew 5,35,23109,164,Mwanza,Geita,Kakora,communal standpipe multiple,-2.627967325,33.079373095,1.0
+Crew 5,36,47451,236,Mwanza,Magu,Mkula,other,-2.627967325,33.079373095,1.0
+Crew 5,37,15008,157,Mara,Bunda,Butimba,other,-2.15765041,33.62336003,1.0
+Crew 5,38,3905,207,Mara,Bunda,Kabasa,communal standpipe multiple,-1.96057215,33.82203168,1.0
+Crew 5,39,41523,143,Mara,Bunda,Wariku,other,-1.93565213,33.79970456,1.0
+Crew 5,40,41028,16,Mara,Bunda,Wariku,other,-1.92322585,33.79741029,1.0
+Crew 5,41,67951,145,Mara,Bunda,Sazira,other,-1.96859368,33.89048416,1.0
+Crew 5,42,10202,177,Mara,Bunda,Hunyari,other,-1.94698599,34.09435858,1.0
+Crew 5,43,32647,160,Mara,Musoma Rural,Buhemba,other,-1.72406496,34.05746044,1.0
+Crew 5,44,14087,205,Mara,Serengeti,Kenyamonta,communal standpipe multiple,-1.67495397,34.30196083,1.0
+Crew 5,45,67934,30,Mara,Rorya,Komuge,communal standpipe multiple,-1.44420665,33.9101171,1.0
+Crew 5,46,18052,58,Mara,Rorya,Nyamagaro,communal standpipe multiple,-1.25195475,33.89049604,1.0
+Crew 5,47,30247,227,Mara,Rorya,Nyamagaro,communal standpipe multiple,-1.25051135,33.88676243,1.0
+Crew 5,48,32300,159,Mara,Tarime,Tai,communal standpipe multiple,-1.12111155,34.09463754,1.0
+Crew 5,49,10892,103,Shinyanga,Bariadi,Nkoma,hand pump,-2.96450202,34.02713185,1.0
+Crew 5,50,2655,117,Shinyanga,Bariadi,Nkoma,hand pump,-2.97567384,34.05121505,1.0

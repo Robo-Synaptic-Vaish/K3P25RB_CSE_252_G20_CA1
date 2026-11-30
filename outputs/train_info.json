@@ -1,0 +1,20 @@
+{
+ "dt_params": {
+  "criterion": "entropy",
+  "max_depth": null,
+  "min_samples_leaf": 5
+ },
+ "dt_cv_f1": 0.647508670783338,
+ "rf_params": {
+  "n_estimators": 200,
+  "min_samples_leaf": 1,
+  "max_features": "sqrt",
+  "max_depth": 30,
+  "class_weight": null
+ },
+ "rf_cv_f1": 0.6846153926395014,
+ "n_train": 47520,
+ "n_val": 11880,
+ "n_features_encoded": 253,
+ "n_features_raw": 30
+}

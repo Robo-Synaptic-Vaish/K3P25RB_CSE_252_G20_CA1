@@ -1,0 +1,8 @@
+pandas>=2.2
+numpy>=2.0
+scikit-learn>=1.5
+matplotlib>=3.8
+folium>=0.17
+streamlit>=1.35
+joblib>=1.4
+python-docx>=1.1
